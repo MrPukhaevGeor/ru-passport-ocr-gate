@@ -1,0 +1,6 @@
+data/
+reference/
+*.zip
+__pycache__/
+.pytest_cache/
+train_answers.jsonl

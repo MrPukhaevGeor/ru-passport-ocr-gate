@@ -41,12 +41,3 @@ python evaluate.py train_answers.jsonl data/train_labels.jsonl
 
 Справочник `reference/subdivisions.csv` — DaData / hflabs fms-unit, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Производные данные (словарь токенов, порог) тоже распространяются по CC BY-SA 4.0.
 
-## Чек-лист (PROMPT.md, раздел 12)
-
-- [x] `postprocess.py` работает на CPU, без сети (проверено на test)
-- [x] В `answers.jsonl` 2000 строк, все doc_id уникальны
-- [ ] Out-of-fold: 0 принятых с ошибкой на всех повторах — выполнено на порогах, но принято всего 1–2 на повтор (см. REPORT.md, раздел 3)
-- [x] Порог выбран с запасом (×0.5); устойчивость бутстрепом не проверена
-- [x] REPORT.md (≤2 страниц), прогноз: принято 1, ожидаемо ошибочных ≈0
-- [x] pytest проходит
-- [x] Test не использовался для подбора порогов
